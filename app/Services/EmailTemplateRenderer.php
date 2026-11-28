@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Support\EmailTemplateCatalog;
+use App\Support\EmailFlag;
 use Illuminate\Database\Eloquent\Model;
 
 class EmailTemplateRenderer
@@ -55,7 +56,7 @@ class EmailTemplateRenderer
             $value = (string) ($context[$field['key']] ?? '');
             $rows[] = ['label' => $field['label'] ?: ($labels[$field['key']] ?? $field['key']), 'value' => $value ?: '—', 'url' => str_ends_with($field['key'], '_url') ? $this->safeUrl($value, $export) : ''];
         }
-        $data = ['brand' => $brand, 'locale' => $locale, 'labels' => $labels, 'audience' => $audience, 'subject' => $subject, 'heading' => $replace($template['heading']), 'preheader' => $replace($template['preheader']), 'paragraphs' => array_values(array_filter(preg_split('/\R\s*\R/u', $replace($template['body'])), fn ($p) => trim($p) !== '')), 'rows' => $rows, 'message' => $template['show_message'] ? (string) ($context['message'] ?? '') : '', 'cta' => $replace($template['cta']), 'ctaUrl' => $this->safeUrl($context['cta_url'] ?? '', $export), 'reason' => $replace($template['reason']), 'logoUrl' => $this->safeUrl($brand['logo_url'] ?? '')];
+        $data = ['flagUrl' => EmailFlag::source($export), 'flagWidth' => EmailFlag::WIDTH, 'flagHeight' => EmailFlag::HEIGHT, 'flagLabel' => EmailFlag::LABEL, 'brand' => $brand, 'locale' => $locale, 'labels' => $labels, 'audience' => $audience, 'subject' => $subject, 'heading' => $replace($template['heading']), 'preheader' => $replace($template['preheader']), 'paragraphs' => array_values(array_filter(preg_split('/\R\s*\R/u', $replace($template['body'])), fn ($p) => trim($p) !== '')), 'rows' => $rows, 'message' => $template['show_message'] ? (string) ($context['message'] ?? '') : '', 'cta' => $replace($template['cta']), 'ctaUrl' => $this->safeUrl($context['cta_url'] ?? '', $export), 'reason' => $replace($template['reason']), 'logoUrl' => $this->safeUrl($brand['logo_url'] ?? '')];
         $text = implode("\n\n", array_filter([$data['heading'], implode("\n\n", $data['paragraphs']), implode("\n", array_map(fn ($row) => $row['label'].': '.$row['value'], $rows)), $data['message'], $data['cta'] ? $data['cta'].': '.$data['ctaUrl'] : '', $data['reason'], $brand['name'], implode("\n", array_filter([$brand['address'] ?? '', $brand['phone'] ?? '', $brand['email'], $brand['website'], $brand['footer'] ?? '']))]));
 
         return ['subject' => $subject, 'html' => view('mail.studio', $data)->render(), 'text' => $text];

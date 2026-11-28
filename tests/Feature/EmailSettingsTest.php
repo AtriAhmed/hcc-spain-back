@@ -113,7 +113,7 @@ class EmailSettingsTest extends TestCase
                     $this->assertNotEmpty($rendered['text']);
                     $this->assertStringContainsString('lang="'.$locale.'"', $rendered['html']);
                     $this->assertStringContainsString(EmailTemplateCatalog::labels($locale)[$audience === 'internal' ? 'internal' : 'external'], $rendered['html']);
-                    $this->assertStringContainsString('background:#AA151B', $rendered['html']);
+                    $this->assertStringContainsString('alt="Spain flag"', $rendered['html']);
                     $this->assertStringContainsString('spain@halalcorrect.com', $rendered['html']);
                     $this->assertStringNotContainsString('France', $rendered['html']);
                     $this->assertStringNotContainsString('{{', $rendered['html']);
