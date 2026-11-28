@@ -2,12 +2,9 @@
 
 namespace App\Http\Controllers;
 
-use App\Mail\ApplyMail;
 use App\Models\Apply;
-use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
-use Illuminate\Support\Facades\Mail;
 
 class AppliesController extends Controller
 {
@@ -132,11 +129,7 @@ class AppliesController extends Controller
             $apply->explanation = $request->input('explanation');
             $apply->save();
 
-            $users = User::all();
-            foreach ($users as $user) {
-                Mail::to($user->email)
-                    ->send(new ApplyMail($apply));
-            }
+            app(\App\Services\FormEmailDispatcher::class)->dispatch('applications', $apply);
 
             return response()->json([
                 'message' => 'Apply added successfully',

@@ -2,12 +2,9 @@
 
 namespace App\Http\Controllers;
 
-use App\Mail\QuestionMail;
 use App\Models\Question;
-use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
-use Illuminate\Support\Facades\Mail;
 
 class QuestionsController extends Controller
 {
@@ -112,11 +109,7 @@ class QuestionsController extends Controller
             $question->question = $request->input('question');
             $question->save();
 
-            $users = User::all();
-            foreach ($users as $user) {
-                Mail::to($user->email)
-                    ->send(new QuestionMail($question));
-            }
+            app(\App\Services\FormEmailDispatcher::class)->dispatch('questions', $question);
 
             return response()->json([
                 'message' => 'Question added successfully',

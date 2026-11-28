@@ -2,11 +2,8 @@
 
 namespace App\Http\Controllers;
 
-use App\Mail\FeedbackMail;
 use App\Models\Feedback;
-use App\Models\User;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Validator;
 
 class FeedbacksController extends Controller
@@ -105,11 +102,8 @@ class FeedbacksController extends Controller
             $feedback->feedback = $request->input('feedback');
             $feedback->save();
 
-            $users = User::all();
-            foreach ($users as $user) {
-                Mail::to($user->email)
-                    ->send(new FeedbackMail($feedback));
-            }
+            app(\App\Services\FormEmailDispatcher::class)->dispatch('feedbacks', $feedback);
+
             return response()->json([
                 'message' => 'Feedback added successfully',
             ], 200);

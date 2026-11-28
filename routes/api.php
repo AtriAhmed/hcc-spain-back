@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\EmailSettingsController;
 use App\Http\Controllers\AppliesController;
 use App\Http\Controllers\SaudiApplicationController;
 use App\Http\Controllers\AuthController;
@@ -57,6 +58,10 @@ Route::get('get-active-posts/{limit?}', [BlogController::class, 'activePosts']);
 Route::get('posts/{slug}', [BlogController::class, 'showBySlug']);
 
 Route::middleware(['auth:sanctum', 'isAPIAdmin'])->group(function () {
+
+    Route::get('email-settings', [EmailSettingsController::class, 'index']);
+    Route::put('email-settings', [EmailSettingsController::class, 'update']);
+    Route::post('email-settings/preview', [EmailSettingsController::class, 'preview']);
 
     Route::get('checkingAuthenticated', function (Request $request) {
         return response()->json(['user' => $request->user(), 'message' => 'You are in'], 200);

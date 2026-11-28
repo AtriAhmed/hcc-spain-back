@@ -2,12 +2,9 @@
 
 namespace App\Http\Controllers;
 
-use App\Mail\ComplaintMail;
 use App\Models\Complaint;
-use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
-use Illuminate\Support\Facades\Mail;
 
 class ComplaintsController extends Controller
 {
@@ -104,11 +101,7 @@ class ComplaintsController extends Controller
             $complaint->complaint = $request->input('complaint');
             $complaint->save();
 
-            $users = User::all();
-            foreach ($users as $user) {
-                Mail::to($user->email)
-                    ->send(new ComplaintMail($complaint));
-            }
+            app(\App\Services\FormEmailDispatcher::class)->dispatch('complaints', $complaint);
 
             return response()->json([
                 'message' => 'Complaint added successfully',

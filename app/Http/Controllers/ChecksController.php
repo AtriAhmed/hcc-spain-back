@@ -2,13 +2,10 @@
 
 namespace App\Http\Controllers;
 
-use App\Mail\CheckMail;
 use App\Models\Check;
-use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Validator;
-use Illuminate\Support\Facades\Mail;
 
 class ChecksController extends Controller
 {
@@ -78,11 +75,7 @@ class ChecksController extends Controller
 
             $check->save();
 
-            $users = User::all();
-            foreach ($users as $user) {
-                Mail::to($user->email)
-                    ->send(new CheckMail($check));
-            }
+            app(\App\Services\FormEmailDispatcher::class)->dispatch('checks', $check);
 
             return response()->json([
                 'message' => 'ajout avec succès',

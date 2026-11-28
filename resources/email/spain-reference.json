@@ -1,0 +1,363 @@
+{
+  "content": {
+    "es": {
+      "contact_form": {
+        "subject": "[{{bureau_name}}] Nuevo formulario de contacto — {{company_name}}",
+        "preheader": "Se ha recibido un nuevo mensaje a través de la web.",
+        "heading": "Nuevo formulario de contacto",
+        "body": "Se ha enviado un nuevo mensaje mediante el formulario de contacto de la web de {{bureau_name}}. Revise los datos a continuación y responda en el plazo habitual.",
+        "cta": "Responder al contacto",
+        "reason": "Recibe esta notificación interna porque figura como destinatario de los formularios de la web de {{bureau_name}}."
+      },
+      "certification_inquiry": {
+        "subject": "[{{bureau_name}}] Nueva consulta de certificación — {{company_name}}",
+        "preheader": "Una empresa solicita información sobre la certificación Halal.",
+        "heading": "Nueva consulta de certificación",
+        "body": "Una empresa ha solicitado información sobre la certificación Halal. Evalúe la consulta y póngase en contacto con la empresa.",
+        "cta": "Abrir consulta",
+        "reason": "Recibe esta notificación interna porque figura como destinatario de las consultas de certificación de {{bureau_name}}."
+      },
+      "certification_application": {
+        "subject": "[{{bureau_name}}] Nueva solicitud de certificación {{application_reference}}",
+        "preheader": "Se ha presentado una nueva solicitud de certificación.",
+        "heading": "Nueva solicitud de certificación",
+        "body": "Se ha presentado una nueva solicitud de certificación. Inicie la revisión de admisión y verifique la información enviada.",
+        "cta": "Abrir solicitud",
+        "reason": "Recibe esta notificación interna porque figura como destinatario de las solicitudes de {{bureau_name}}."
+      },
+      "document_submission": {
+        "subject": "[{{bureau_name}}] Nuevos documentos recibidos — {{application_reference}}",
+        "preheader": "Se han cargado nuevos documentos para una solicitud.",
+        "heading": "Nueva entrega de documentos",
+        "body": "Se han enviado nuevos documentos para la solicitud indicada. Revíselos como parte del expediente de certificación.",
+        "cta": "Ver documentos",
+        "reason": "Recibe esta notificación interna porque figura como destinatario de los documentos de {{bureau_name}}."
+      },
+      "client_registration": {
+        "subject": "[{{bureau_name}}] Nuevo registro de cliente — {{company_name}}",
+        "preheader": "Se ha registrado una nueva cuenta de cliente.",
+        "heading": "Nuevo registro de cliente",
+        "body": "Se ha registrado un nuevo cliente. Verifique los datos de la empresa y complete el proceso de alta.",
+        "cta": "Ver cliente",
+        "reason": "Recibe esta notificación interna porque figura como destinatario de los registros de clientes de {{bureau_name}}."
+      },
+      "status_update_internal": {
+        "subject": "[{{bureau_name}}] Cambio de estado {{application_reference}}: {{application_status}}",
+        "preheader": "Cambio de estado importante en una solicitud.",
+        "heading": "Actualización importante de estado",
+        "body": "El estado de la solicitud indicada ha cambiado y puede requerir su intervención.",
+        "cta": "Abrir solicitud",
+        "reason": "Recibe esta notificación interna porque es responsable de solicitudes en {{bureau_name}}."
+      },
+      "inquiry_received": {
+        "subject": "Hemos recibido su consulta — Halal Correct Certification",
+        "preheader": "Gracias por ponerse en contacto con {{bureau_name}}.",
+        "heading": "Gracias por su consulta",
+        "body": "Estimado/a {{contact_name}}:\n\nGracias por ponerse en contacto con Halal Correct Certification. Hemos recibido su consulta y un miembro del equipo de {{bureau_name}} le responderá lo antes posible.",
+        "cta": "Visitar nuestra web",
+        "reason": "Recibe este correo porque envió un formulario en la web de {{bureau_name}} con esta dirección de correo."
+      },
+      "application_received": {
+        "subject": "Hemos recibido su solicitud de certificación {{application_reference}}",
+        "preheader": "Su solicitud está en tramitación.",
+        "heading": "Solicitud recibida",
+        "body": "Estimado/a {{contact_name}}:\n\nLe confirmamos la recepción de su solicitud de certificación Halal. Nuestro equipo la revisará y le informará de los siguientes pasos. Indique su número de referencia en toda la correspondencia.",
+        "cta": "Contactar",
+        "reason": "Recibe este correo porque se presentó una solicitud a {{bureau_name}} con esta dirección de correo."
+      },
+      "documents_received": {
+        "subject": "Documentos recibidos para la solicitud {{application_reference}}",
+        "preheader": "Gracias por enviar su documentación.",
+        "heading": "Documentos recibidos",
+        "body": "Estimado/a {{contact_name}}:\n\nLe confirmamos que hemos recibido sus documentos. Se revisarán como parte de su expediente de certificación. Nos pondremos en contacto con usted si se necesita información adicional.",
+        "cta": "Contactar",
+        "reason": "Recibe este correo porque se enviaron documentos a {{bureau_name}} para su solicitud."
+      },
+      "additional_info": {
+        "subject": "Se requiere información adicional — solicitud {{application_reference}}",
+        "preheader": "Necesitamos información adicional para continuar.",
+        "heading": "Información adicional requerida",
+        "body": "Estimado/a {{contact_name}}:\n\nPara continuar con la tramitación de su solicitud de certificación, le rogamos que nos facilite la información adicional que se describe a continuación.",
+        "cta": "Enviar información",
+        "reason": "Recibe este correo porque tiene una solicitud de certificación abierta con {{bureau_name}}."
+      },
+      "status_notification": {
+        "subject": "Actualización del estado de su solicitud {{application_reference}}",
+        "preheader": "El estado de su solicitud ha cambiado.",
+        "heading": "Actualización de estado",
+        "body": "Estimado/a {{contact_name}}:\n\nEl estado de su solicitud de certificación se ha actualizado. El estado actual se indica a continuación.",
+        "cta": "Contactar",
+        "reason": "Recibe este correo porque tiene una solicitud de certificación con {{bureau_name}}."
+      }
+    },
+    "en": {
+      "contact_form": {
+        "subject": "[{{bureau_name}}] New contact form submission — {{company_name}}",
+        "preheader": "A new message was received via the website.",
+        "heading": "New contact form submission",
+        "body": "A new message has been submitted through the {{bureau_name}} website contact form. Please review the details below and respond within the usual service time.",
+        "cta": "Reply to contact",
+        "reason": "You receive this internal notification because you are registered as a recipient for {{bureau_name}} website forms."
+      },
+      "certification_inquiry": {
+        "subject": "[{{bureau_name}}] New certification inquiry — {{company_name}}",
+        "preheader": "A company requests information about Halal certification.",
+        "heading": "New certification inquiry",
+        "body": "A company has requested information about Halal certification. Please assess the inquiry and contact the company.",
+        "cta": "Open inquiry",
+        "reason": "You receive this internal notification because you are registered as a recipient for {{bureau_name}} certification inquiries."
+      },
+      "certification_application": {
+        "subject": "[{{bureau_name}}] New certification application {{application_reference}}",
+        "preheader": "A new certification application has been submitted.",
+        "heading": "New certification application",
+        "body": "A new certification application has been submitted. Please start the intake review and verify the submitted information.",
+        "cta": "Open application",
+        "reason": "You receive this internal notification because you are registered as a recipient for {{bureau_name}} applications."
+      },
+      "document_submission": {
+        "subject": "[{{bureau_name}}] New documents submitted — {{application_reference}}",
+        "preheader": "New documents were uploaded for an application.",
+        "heading": "New document submission",
+        "body": "New documents have been submitted for the application below. Please review them as part of the certification file.",
+        "cta": "View documents",
+        "reason": "You receive this internal notification because you are registered as a recipient for {{bureau_name}} document submissions."
+      },
+      "client_registration": {
+        "subject": "[{{bureau_name}}] New client registration — {{company_name}}",
+        "preheader": "A new client account has been registered.",
+        "heading": "New client registration",
+        "body": "A new client has registered. Please verify the company details and complete the onboarding.",
+        "cta": "View client",
+        "reason": "You receive this internal notification because you are registered as a recipient for {{bureau_name}} client registrations."
+      },
+      "status_update_internal": {
+        "subject": "[{{bureau_name}}] Status update {{application_reference}}: {{application_status}}",
+        "preheader": "An application has an important status change.",
+        "heading": "Important application status update",
+        "body": "The status of the application below has changed and may require your action.",
+        "cta": "Open application",
+        "reason": "You receive this internal notification because you are responsible for applications at {{bureau_name}}."
+      },
+      "inquiry_received": {
+        "subject": "We have received your inquiry — Halal Correct Certification",
+        "preheader": "Thank you for contacting {{bureau_name}}.",
+        "heading": "Thank you for your inquiry",
+        "body": "Dear {{contact_name}},\n\nThank you for contacting Halal Correct Certification. We have received your inquiry and a member of the {{bureau_name}} team will respond as soon as possible.",
+        "cta": "Visit our website",
+        "reason": "You receive this email because you submitted a form on the {{bureau_name}} website using this email address."
+      },
+      "application_received": {
+        "subject": "Your certification application {{application_reference}} has been received",
+        "preheader": "Your application is now being processed.",
+        "heading": "Application received",
+        "body": "Dear {{contact_name}},\n\nWe confirm receipt of your Halal certification application. Our team will review your application and contact you about the next steps. Please keep your reference number for all correspondence.",
+        "cta": "Contact us",
+        "reason": "You receive this email because an application was submitted to {{bureau_name}} with this email address."
+      },
+      "documents_received": {
+        "subject": "Documents received for application {{application_reference}}",
+        "preheader": "Thank you for submitting your documents.",
+        "heading": "Documents received",
+        "body": "Dear {{contact_name}},\n\nWe confirm that we have received your documents. They will be reviewed as part of your certification file. We will contact you if anything further is required.",
+        "cta": "Contact us",
+        "reason": "You receive this email because documents were submitted to {{bureau_name}} for your application."
+      },
+      "additional_info": {
+        "subject": "Additional information required — application {{application_reference}}",
+        "preheader": "We need further information to continue your application.",
+        "heading": "Additional information required",
+        "body": "Dear {{contact_name}},\n\nTo continue processing your certification application, we kindly ask you to provide the additional information described below.",
+        "cta": "Provide information",
+        "reason": "You receive this email because you have an open certification application with {{bureau_name}}."
+      },
+      "status_notification": {
+        "subject": "Status update for your application {{application_reference}}",
+        "preheader": "The status of your application has changed.",
+        "heading": "Application status update",
+        "body": "Dear {{contact_name}},\n\nThe status of your certification application has been updated. The current status is shown below.",
+        "cta": "Contact us",
+        "reason": "You receive this email because you have a certification application with {{bureau_name}}."
+      }
+    }
+  },
+  "labels": {
+    "es": {
+      "internal": "Notificación interna",
+      "external": "Comunicación al cliente",
+      "details": "Datos del envío",
+      "message": "Mensaje",
+      "contact": "Contacto",
+      "why": "Por qué recibe este correo",
+      "official": "Este es un mensaje oficial de Halal Correct Certification.",
+      "rights": "Todos los derechos reservados.",
+      "company_name": "Empresa",
+      "contact_name": "Persona de contacto",
+      "contact_email": "Correo electrónico",
+      "contact_phone": "Teléfono",
+      "form_type": "Tipo de formulario",
+      "submission_date": "Fecha",
+      "application_reference": "Referencia",
+      "application_status": "Estado",
+      "submission_details": "Datos adicionales",
+      "website": "Web",
+      "phone": "Teléfono",
+      "address": "Dirección"
+    },
+    "en": {
+      "internal": "Internal notification",
+      "external": "Client communication",
+      "details": "Submission details",
+      "message": "Message",
+      "contact": "Contact",
+      "why": "Why you received this email",
+      "official": "This is an official message from Halal Correct Certification.",
+      "rights": "All rights reserved.",
+      "company_name": "Company",
+      "contact_name": "Contact person",
+      "contact_email": "Email",
+      "contact_phone": "Telephone",
+      "form_type": "Form type",
+      "submission_date": "Date",
+      "application_reference": "Reference",
+      "application_status": "Status",
+      "submission_details": "Additional details",
+      "website": "Website",
+      "phone": "Telephone",
+      "address": "Address"
+    }
+  },
+  "templates": [
+    {
+      "id": "contact_form",
+      "category": "internal",
+      "name": "New contact form submission",
+      "fields": [
+        "company_name",
+        "contact_name",
+        "contact_email",
+        "contact_phone",
+        "form_type",
+        "submission_date"
+      ],
+      "hasMessage": true
+    },
+    {
+      "id": "certification_inquiry",
+      "category": "internal",
+      "name": "New certification inquiry",
+      "fields": [
+        "company_name",
+        "contact_name",
+        "contact_email",
+        "contact_phone",
+        "submission_date"
+      ],
+      "hasMessage": true
+    },
+    {
+      "id": "certification_application",
+      "category": "internal",
+      "name": "New certification application",
+      "fields": [
+        "application_reference",
+        "company_name",
+        "contact_name",
+        "contact_email",
+        "contact_phone",
+        "submission_date"
+      ],
+      "hasMessage": true
+    },
+    {
+      "id": "document_submission",
+      "category": "internal",
+      "name": "New document submission",
+      "fields": [
+        "application_reference",
+        "company_name",
+        "contact_name",
+        "contact_email",
+        "submission_date"
+      ],
+      "hasMessage": true
+    },
+    {
+      "id": "client_registration",
+      "category": "internal",
+      "name": "New client registration",
+      "fields": [
+        "company_name",
+        "contact_name",
+        "contact_email",
+        "contact_phone",
+        "submission_date"
+      ],
+      "hasMessage": false
+    },
+    {
+      "id": "status_update_internal",
+      "category": "internal",
+      "name": "Important application status update",
+      "fields": [
+        "application_reference",
+        "application_status",
+        "company_name",
+        "submission_date"
+      ],
+      "hasMessage": true
+    },
+    {
+      "id": "inquiry_received",
+      "category": "external",
+      "name": "Inquiry received confirmation",
+      "fields": [
+        "form_type",
+        "submission_date"
+      ],
+      "hasMessage": true
+    },
+    {
+      "id": "application_received",
+      "category": "external",
+      "name": "Application received confirmation",
+      "fields": [
+        "application_reference",
+        "company_name",
+        "submission_date"
+      ],
+      "hasMessage": false
+    },
+    {
+      "id": "documents_received",
+      "category": "external",
+      "name": "Documents received confirmation",
+      "fields": [
+        "application_reference",
+        "submission_date"
+      ],
+      "hasMessage": false
+    },
+    {
+      "id": "additional_info",
+      "category": "external",
+      "name": "Request for additional information",
+      "fields": [
+        "application_reference",
+        "company_name"
+      ],
+      "hasMessage": true
+    },
+    {
+      "id": "status_notification",
+      "category": "external",
+      "name": "Application status notification",
+      "fields": [
+        "application_reference",
+        "application_status",
+        "submission_date"
+      ],
+      "hasMessage": false
+    }
+  ]
+}

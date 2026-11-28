@@ -2,15 +2,10 @@
 
 namespace App\Http\Controllers;
 
-use App\Mail\AlertMail;
-use App\Mail\CheckMail;
-use App\Mail\SaudiApplicationMail;
 use App\Models\SaudiApplication;
-use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Validator;
-use Illuminate\Support\Facades\Mail;
 
 class SaudiApplicationController extends Controller
 {
@@ -101,23 +96,7 @@ class SaudiApplicationController extends Controller
 
             $application->save();
 
-            $users = User::where("saudi", 1)->get();
-            $fromAddress = env("MAIL_FROM_ADDRESS"); // Get default from address
-
-            foreach ($users as $user) {
-                try {
-                    // Use primary SMTP settings
-                    Mail::mailer('smtp')->to($user->email)->send(new SaudiApplicationMail($application, $fromAddress));
-                } catch (\Exception $e) {
-                    // Fallback to temporary mailer
-                    $temporaryEmail = env("TEMPORARY_EMAIL");
-                    Mail::mailer('temp_smtp')->to($user->email)->send(new SaudiApplicationMail($application, $temporaryEmail));
-
-                    // Notify you that the temporary email was used
-                    Mail::mailer('temp_smtp')->to(env("DEVELOPER_EMAIL"))
-                        ->send(new AlertMail("Email sent to {$user->email} using temporary email.", $temporaryEmail));
-                }
-            }
+            app(\App\Services\FormEmailDispatcher::class)->dispatch('saudi_applications', $application);
 
             return response()->json([
                 'message' => 'Application added successfully',
